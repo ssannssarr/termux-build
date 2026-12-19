@@ -1,4 +1,4 @@
-name: zensical-termux-wheels
+name: py-spy-termux-wheels
 on:
   workflow_dispatch:
 
@@ -35,5 +35,5 @@ jobs:
 
       - uses: actions/upload-artifact@v4
         with:
-          name: termux-wheels
+          name: py-spy-termux-wheels
           path: out/*.whl
